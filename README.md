@@ -155,12 +155,6 @@ Declarative optimisation using Answer Set Programming.
 
 Jönköping University · Sweden · Expected graduation: June 2027
 
-### Research projects
-
-- **Conformal Classification:** Investigation of calibration strategies, predictive uncertainty and algorithmic fairness.
-- **Football Player Role Analysis:** Application of unsupervised learning to football passing and receiving networks.
-- **Informal Economy Estimation and Detection:** Systematic literature review of machine learning and deep learning approaches.
-
 ### Conference presentations
 
 - **EULiST Student Conference — Brno, Czech Republic, June 2026:** Presentation of collaborative research on machine learning and deep learning approaches for informal economy estimation and detection.
