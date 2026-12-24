@@ -46,7 +46,7 @@ Cooperative multi-agent reinforcement learning for snow removal.
 <td width="50%" valign="top">
 
 <a href="https://github.com/giustacchini/marl-soccer-project-optimization">
-<img src="https://github.com/giustacchini/snowplow-project/raw/main/assets/branding/banner.png" width="100%" alt="MARL Soccer">
+<img src="https://github.com/giustacchini/marl-soccer-project-optimization/raw/main/assets/branding/banner.png" width="100%" alt="MARL Soccer">
 </a>
 
 **[MARL Soccer](https://github.com/giustacchini/marl-soccer-project-optimization)**
