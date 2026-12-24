@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-labelledby="title desc">
+<title id="title">AI Engineering portfolio banner</title><desc id="desc">Personal portfolio banner with editable name and abstract computational network.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#0F172A"/><stop offset="1" stop-color="#142B40"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94A3B8" stroke-opacity=".09"/></pattern></defs>
+<rect width="1600" height="400" fill="url(#bg)"/><rect x="1040" width="560" height="400" fill="url(#grid)"/>
+<rect x="64" y="64" width="5" height="270" rx="2" fill="#0891B2"/>
+<g font-family="Inter, DejaVu Sans, Arial, sans-serif"><text x="94" y="90" font-size="19" letter-spacing="4" fill="#94A3B8">RESEARCH &amp; ENGINEERING</text>
+<text id="profile-name" x="90" y="180" font-size="76" font-weight="700" fill="#F1F5F9">VLADIMIR GIUSTACCHINI</text>
+<text x="94" y="231" font-size="32" fill="#CBD5E1">MSc Student in AI Engineering</text>
+<path d="M94 259H235" stroke="#0891B2" stroke-width="3"/>
+<text x="94" y="300" font-size="23" fill="#CBD5E1">Machine Learning · Reinforcement Learning</text>
+<text x="94" y="334" font-size="23" fill="#CBD5E1">Computational Optimisation</text></g>
+<path d="M1070 100L1190 65" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1070 100L1190 155" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1070 200L1190 155" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1070 200L1190 245" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1070 300L1190 245" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1070 300L1190 335" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1190 65L1320 100" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1190 155L1320 100" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1190 155L1320 200" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1190 245L1320 200" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1190 245L1320 300" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1190 335L1320 300" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1320 100L1450 65" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1320 100L1450 155" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1320 200L1450 155" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1320 200L1450 245" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1320 300L1450 245" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<path d="M1320 300L1450 335" stroke="#0891B2" stroke-width="1.5" opacity=".48"/>
+<circle cx="1070" cy="100" r="16" fill="none" stroke="#2563EB" opacity=".35"/><circle cx="1070" cy="100" r="7" fill="#2563EB"/>
+<circle cx="1070" cy="200" r="16" fill="none" stroke="#0891B2" opacity=".35"/><circle cx="1070" cy="200" r="7" fill="#0891B2"/>
+<circle cx="1070" cy="300" r="16" fill="none" stroke="#059669" opacity=".35"/><circle cx="1070" cy="300" r="7" fill="#059669"/>
+<circle cx="1190" cy="65" r="16" fill="none" stroke="#0891B2" opacity=".35"/><circle cx="1190" cy="65" r="7" fill="#0891B2"/>
+<circle cx="1190" cy="155" r="16" fill="none" stroke="#059669" opacity=".35"/><circle cx="1190" cy="155" r="7" fill="#059669"/>
+<circle cx="1190" cy="245" r="16" fill="none" stroke="#7C3AED" opacity=".35"/><circle cx="1190" cy="245" r="7" fill="#7C3AED"/>
+<circle cx="1190" cy="335" r="16" fill="none" stroke="#2563EB" opacity=".35"/><circle cx="1190" cy="335" r="7" fill="#2563EB"/>
+<circle cx="1320" cy="100" r="16" fill="none" stroke="#059669" opacity=".35"/><circle cx="1320" cy="100" r="7" fill="#059669"/>
+<circle cx="1320" cy="200" r="16" fill="none" stroke="#7C3AED" opacity=".35"/><circle cx="1320" cy="200" r="7" fill="#7C3AED"/>
+<circle cx="1320" cy="300" r="16" fill="none" stroke="#2563EB" opacity=".35"/><circle cx="1320" cy="300" r="7" fill="#2563EB"/>
+<circle cx="1450" cy="65" r="16" fill="none" stroke="#7C3AED" opacity=".35"/><circle cx="1450" cy="65" r="7" fill="#7C3AED"/>
+<circle cx="1450" cy="155" r="16" fill="none" stroke="#2563EB" opacity=".35"/><circle cx="1450" cy="155" r="7" fill="#2563EB"/>
+<circle cx="1450" cy="245" r="16" fill="none" stroke="#0891B2" opacity=".35"/><circle cx="1450" cy="245" r="7" fill="#0891B2"/>
+<circle cx="1450" cy="335" r="16" fill="none" stroke="#059669" opacity=".35"/><circle cx="1450" cy="335" r="7" fill="#059669"/>
+</svg>
