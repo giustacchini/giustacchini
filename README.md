@@ -45,8 +45,8 @@ Cooperative multi-agent reinforcement learning for snow removal.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/giustacchini/marl-soccer-project-optimization">
-<img src="https://github.com/giustacchini/marl-soccer-project-optimization/raw/main/assets/branding/banner.png" width="100%" alt="MARL Soccer">
+<a href="https://github.com/giustacchini/marl-soccer-project">
+<img src="https://github.com/giustacchini/marl-soccer-project/raw/main/assets/branding/banner.png" width="100%" alt="MARL Soccer">
 </a>
 
 **[MARL Soccer](https://github.com/giustacchini/marl-soccer-project-optimization)**
@@ -81,7 +81,7 @@ Unsupervised learning through passing and receiving networks.
 <td width="50%" valign="top">
 
 <a href="https://github.com/giustacchini/nhl26-line-combos">
-<img src="https://github.com/giustacchini/football-player-role-analysis/raw/main/assets/branding/banner.png" width="100%" alt="NHL 26 HUT Line Optimisation">
+<img src="https://github.com/giustacchini/nhl26-line-combos/raw/main/assets/branding/banner.png" width="100%" alt="NHL 26 HUT Line Optimisation">
 </a>
 
 **[NHL 26 HUT Line Optimisation](https://github.com/giustacchini/nhl26-line-combos)**
