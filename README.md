@@ -49,7 +49,7 @@ Cooperative multi-agent reinforcement learning for snow removal.
 <img src="https://github.com/giustacchini/marl-soccer-project/raw/main/assets/branding/banner.png" width="100%" alt="MARL Soccer">
 </a>
 
-**[MARL Soccer](https://github.com/giustacchini/marl-soccer-project-optimization)**
+**[MARL Soccer](https://github.com/giustacchini/marl-soccer-project)**
 
 Cooperative and competitive learning with asymmetric agent roles.
 
